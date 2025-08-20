@@ -1,7 +1,11 @@
 # random_uuid
 
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
-[![Scala 3.7.2](https://img.shields.io/badge/scala-3.7.2-red.svg)](https://www.scala-lang.org/)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.edadma/random_uuid_sjs1_3)
+[![Last Commit](https://img.shields.io/github/last-commit/edadma/random_uuid)](https://github.com/edadma/random_uuid/commits)
+![GitHub](https://img.shields.io/github/license/edadma/random_uuid)
+![Scala Version](https://img.shields.io/badge/Scala-3.7.2-blue.svg)
+![ScalaJS Version](https://img.shields.io/badge/Scala.js-1.19.0-blue.svg)
+![Scala Native Version](https://img.shields.io/badge/Scala_Native-0.5.8-blue.svg)
 
 A cross-platform Scala library for generating random UUIDs that works seamlessly across JVM, JavaScript (Node.js), and Scala Native platforms.
 
